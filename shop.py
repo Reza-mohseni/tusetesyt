@@ -11,4 +11,4 @@ def find_by_name(products, text):
 
 
 def search_by_name(products, text):
-    return [p for p in products if text.lower() in p.name.lower()]
+    return [p for p in products if text.lower() in p.name.lower()]# Work in progress
