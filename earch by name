@@ -1,0 +1,17 @@
+[1mdiff --git a/shop.py b/shop.py[m
+[1mindex bf9f23e..9b16678 100644[m
+[1m--- a/shop.py[m
+[1m+++ b/shop.py[m
+[36m@@ -2,4 +2,9 @@[m [mclass Product:[m
+     def __init__(self, sku, name, price):[m
+         self.sku = sku[m
+         self.name = name[m
+[31m-        self.price = price[m
+\ No newline at end of file[m
+[32m+[m[32m        self.price = price[m
+[32m+[m
+[32m+[m
+[32m+[m
+[32m+[m[32mdef find_by_name(products, text):[m
+[32m+[m[32m    return [p for p in products if text.lower() in p.name.lower()][m[41m        [m
+\ No newline at end of file[m

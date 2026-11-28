@@ -1,0 +1,7 @@
+* 0787447 Add .gitignore
+* 0daea69 Describe project
+* 9d9a419 Add documentation
+* fe57b13 Add search test
+* 29ef829 Add search by name
+* adc5f62 Add Product model
+* 9cfa2fe Add README
